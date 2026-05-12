@@ -1,0 +1,637 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #000;
+    color: white;
+    overflow-x: hidden;
+    caret-color: transparent;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.flex{
+    display: flex;
+}
+
+/* HEADER */
+
+header{
+
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    padding: 22px 0;
+
+    background: rgba(0,0,0,0.92);
+
+    backdrop-filter: blur(10px);
+
+    z-index: 999;
+}
+
+header .interface{
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img{
+    max-width: 150px;
+}
+
+header nav ul{
+    list-style: none;
+}
+
+header nav ul li{
+    display: inline-block;
+    margin: 0 18px;
+}
+
+header nav ul li a{
+
+    color: #8b8b8b;
+
+    text-decoration: none;
+
+    transition: .3s ease;
+}
+
+header nav ul li a:hover{
+    color: white;
+}
+
+/* BOTÕES */
+
+.btn-contato button,
+.btn-social button{
+
+    border: none;
+
+    cursor: pointer;
+
+    color: white;
+
+    transition: .3s ease;
+
+    background: linear-gradient(
+        90deg,
+        #8c2be0,
+        #a855f7
+    );
+}
+
+.btn-contato button{
+
+    padding: 13px 34px;
+
+    border-radius: 35px;
+
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.btn-social button{
+
+    width: 60px;
+    height: 60px;
+
+    border-radius: 50%;
+
+    font-size: 22px;
+}
+
+.btn-contato button:hover,
+.btn-social button:hover{
+
+    transform: scale(1.05);
+
+    box-shadow:
+        0 0 15px rgba(140,43,224,0.7),
+        0 0 40px rgba(140,43,224,0.3);
+}
+
+/* MAIN */
+
+main{
+    padding-top: 140px;
+}
+
+/* TÍTULOS */
+
+.titulo{
+
+    text-align: center;
+
+    font-size: 42px;
+
+    margin-bottom: 60px;
+
+    letter-spacing: 1px;
+}
+
+.titulo span{
+    color: #a855f7;
+}
+
+/* TOPO */
+
+section.topo-do-site{
+    padding: 50px 0 70px;
+}
+
+.topo-do-site .flex{
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 80px;
+
+    flex-wrap: wrap;
+}
+
+.txt-topo-site{
+
+    flex: 1;
+    min-width: 320px;
+}
+
+.topo-do-site h1{
+
+    font-size: 60px;
+
+    line-height: 74px;
+
+    letter-spacing: 1px;
+}
+
+.topo-do-site h1 span{
+    color: #a855f7;
+}
+
+.topo-do-site p{
+
+    margin: 35px 0;
+
+    line-height: 34px;
+
+    font-size: 17px;
+
+    color: rgba(255,255,255,0.82);
+}
+
+/* IMAGEM */
+
+.img-topo-site{
+
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-width: 320px;
+
+    overflow: visible;
+}
+
+.img-topo-site img{
+
+    width: 100%;
+    max-width: 430px;
+
+    object-fit: contain;
+
+    display: block;
+
+    animation: flutuar 2.5s ease-in-out infinite alternate;
+}
+
+@keyframes flutuar{
+
+    0%{
+        transform: translateY(0px);
+    }
+
+    100%{
+        transform: translateY(18px);
+    }
+
+}
+
+/* ESPECIALIDADES */
+
+section.especialidades{
+    padding: 20px 0 80px;
+}
+
+.especialidades .flex{
+
+    justify-content: center;
+
+    align-items: stretch;
+
+    flex-wrap: wrap;
+
+    gap: 35px;
+}
+
+.especialidades-box{
+
+    position: relative;
+
+    overflow: hidden;
+
+    width: 100%;
+    max-width: 500px;
+
+    padding: 38px;
+
+    border-radius: 28px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(140,43,224,0.18),
+        rgba(70,15,120,0.28)
+    );
+
+    border: 1px solid rgba(140,43,224,0.35);
+
+    backdrop-filter: blur(10px);
+
+    transition: .35s ease;
+}
+
+.especialidades-box::before{
+
+    content: '';
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    top: -120px;
+    right: -120px;
+
+    border-radius: 50%;
+
+    background: rgba(140,43,224,0.18);
+
+    filter: blur(60px);
+}
+
+.especialidades-box:hover{
+
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 0 20px rgba(140,43,224,0.45),
+        0 0 50px rgba(140,43,224,0.15);
+}
+
+.especialidades-box i{
+
+    font-size: 65px;
+
+    color: #c084fc;
+
+    margin-bottom: 20px;
+
+    display: inline-block;
+}
+
+.especialidades-box h3{
+
+    font-size: 28px;
+
+    line-height: 38px;
+
+    margin-bottom: 22px;
+
+    color: #d8b4fe;
+}
+
+.especialidades-box p{
+
+    line-height: 32px;
+
+    color: rgba(255,255,255,0.84);
+
+    margin-bottom: 25px;
+}
+
+.especialidades-box ul{
+
+    list-style: none;
+}
+
+.especialidades-box ul li{
+
+    margin-bottom: 15px;
+
+    line-height: 28px;
+
+    position: relative;
+
+    padding-left: 28px;
+
+    color: rgba(255,255,255,0.88);
+}
+
+.especialidades-box ul li::before{
+
+    content: '✦';
+
+    position: absolute;
+
+    left: 0;
+
+    color: #c084fc;
+}
+
+.especialidades-box span{
+
+    color: #d8b4fe;
+
+    font-weight: 600;
+}
+
+/* SOBRE */
+
+section.sobre{
+    padding: 20px 0 80px;
+}
+
+.sobre .flex{
+
+    align-items: center;
+
+    gap: 70px;
+
+    flex-wrap: wrap;
+}
+
+.imagem-sobre{
+
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+}
+
+.imagem-sobre img{
+
+    width: 100%;
+    max-width: 380px;
+
+    border-radius: 30px;
+}
+
+.txt-sobre{
+
+    flex: 1;
+    min-width: 320px;
+}
+
+.txt-sobre h2{
+
+    font-size: 44px;
+
+    line-height: 58px;
+
+    margin-bottom: 25px;
+}
+
+.txt-sobre h2 span{
+
+    display: block;
+
+    color: #a855f7;
+}
+
+.txt-sobre p{
+
+    line-height: 34px;
+
+    color: rgba(255,255,255,0.82);
+
+    margin-bottom: 20px;
+}
+
+.btn-social{
+
+    display: flex;
+
+    gap: 15px;
+
+    margin-top: 30px;
+}
+
+.btn-social a{
+    text-decoration: none;
+}
+
+/* RESPONSIVO */
+
+@media screen and (max-width: 1100px){
+
+    .topo-do-site h1{
+
+        font-size: 50px;
+
+        line-height: 62px;
+    }
+
+    .txt-sobre h2{
+
+        font-size: 38px;
+
+        line-height: 50px;
+    }
+}
+
+@media screen and (max-width: 950px){
+
+    header nav{
+        display: none;
+    }
+
+    .topo-do-site .flex,
+    .sobre .flex{
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .btn-social{
+        justify-content: center;
+    }
+
+    .txt-sobre{
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .topo-do-site h1{
+
+        font-size: 44px;
+
+        line-height: 56px;
+    }
+
+    .topo-do-site p{
+
+        font-size: 16px;
+
+        line-height: 32px;
+    }
+
+    .titulo{
+        font-size: 36px;
+    }
+}
+
+@media screen and (max-width: 768px){
+
+    main{
+        padding-top: 120px;
+    }
+
+    .interface{
+        padding: 0 7%;
+    }
+
+    .topo-do-site h1{
+
+        font-size: 36px;
+
+        line-height: 48px;
+    }
+
+    .titulo{
+
+        font-size: 30px;
+
+        margin-bottom: 45px;
+    }
+
+    .especialidades-box{
+
+        padding: 30px;
+    }
+
+    .especialidades-box h3{
+
+        font-size: 24px;
+
+        line-height: 34px;
+    }
+
+    .txt-sobre h2{
+
+        font-size: 32px;
+
+        line-height: 44px;
+    }
+
+    .txt-sobre p{
+
+        line-height: 30px;
+    }
+}
+
+@media screen and (max-width: 500px){
+
+    .logo img{
+        max-width: 120px;
+    }
+
+    .btn-contato button{
+
+        padding: 11px 24px;
+
+        font-size: 14px;
+    }
+
+    .topo-do-site h1{
+
+        font-size: 30px;
+
+        line-height: 42px;
+    }
+
+    .topo-do-site p{
+
+        font-size: 15px;
+
+        line-height: 28px;
+    }
+
+    .especialidades-box{
+
+        padding: 26px;
+    }
+
+    .especialidades-box i{
+        font-size: 55px;
+    }
+
+    .especialidades-box h3{
+
+        font-size: 22px;
+
+        line-height: 30px;
+    }
+
+    .especialidades-box p,
+    .especialidades-box ul li{
+
+        font-size: 14px;
+
+        line-height: 26px;
+    }
+
+    .txt-sobre h2{
+
+        font-size: 28px;
+
+        line-height: 38px;
+    }
+
+    .txt-sobre p{
+
+        font-size: 14px;
+
+        line-height: 28px;
+    }
+
+    .btn-social button{
+
+        width: 54px;
+        height: 54px;
+
+        font-size: 20px;
+    }
+}
